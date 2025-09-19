@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaleidofin Product Brochure</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8; /* Light gray background for contrast */
+            -webkit-print-color-adjust: exact; /* Ensures colors print correctly */
+            color-adjust: exact;
+        }
+        .brochure-page {
+            width: 8.5in;
+            min-height: 11in;
+            height: auto;
+            margin: 2rem auto;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            background-color: #ffffff;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        :root {
+            --brand-dark-blue: #0F547E;
+            --brand-teal: #28B2B6;
+            --brand-dark-teal-bg: #004D4B;
+            --brand-light-teal-bg: #E0F2F1;
+            --brand-text-primary: #1A202C;
+            --brand-text-secondary: #4A5568;
+        }
+        .brand-text-dark-blue { color: var(--brand-dark-blue); }
+        .bg-brand-dark-teal-bg { background-color: var(--brand-dark-teal-bg); }
+        .brand-text-teal { color: var(--brand-teal); }
+        .border-brand-teal { border-color: var(--brand-teal); }
+        .bg-brand-light-teal-bg { background-color: var(--brand-light-teal-bg); }
+        .bg-brand-teal { background-color: var(--brand-teal); }
+
+        .header-swoop {
+            position: relative;
+            background: var(--brand-dark-teal-bg);
+            height: 160px;
+            color: white;
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            padding: 2rem;
+        }
+
+        .header-swoop::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 80px;
+            background: white;
+            clip-path: polygon(0 100%, 100% 0, 100% 100%);
+        }
+        
+        .header-logo svg {
+            height: 40px;
+            width: auto;
+        }
+        
+        .product-logo {
+            margin-bottom: 0.5rem;
+        }
+        
+        .icon-lg {
+            width: 48px;
+            height: 48px;
+            padding: 8px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .icon-md {
+            width: 32px;
+            height: 32px;
+            padding: 6px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        @media print {
+            body {
+                background-color: #ffffff;
+            }
+            .brochure-page {
+                margin: 0;
+                box-shadow: none;
+            }
+        }
+        @page {
+            size: A4;
+            margin: 0;
+        }
+    </style>
+</head>
+<body class="p-4">
+    <div class="brochure-page">
+        <header class="header-swoop">
+            <div class="header-logo">
+                <svg width="264" height="69" viewBox="0 0 264 69" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0 28.6165L29.6939 14.0607V25.7053L0 40.2611V28.6165Z" fill="white"/>
+                    <path d="M0 40.5523L29.6939 55.1081V43.4634L0 28.9076V40.5523Z" fill="#28B2B6"/>
+                    <path d="M67.9042 27.1169L57.14 38.4274L68.1228 54H59.2164L52.1131 43.7276L49.1079 46.8967V54H41.8407V14.4402H49.1079V37.1161L58.3967 27.1169H67.9042ZM66.8046 46.6782C66.8046 44.3833 67.5513 42.5437 69.0448 41.1595C70.5383 39.7752 72.469 38.901 74.8367 38.5367L81.4482 37.5532C82.796 37.3711 83.4699 36.7336 83.4699 35.6408C83.4699 34.6208 83.0692 33.783 82.2678 33.1273C81.5029 32.4716 80.3918 32.1438 78.9348 32.1438C77.4048 32.1438 76.1845 32.5627 75.2738 33.4005C74.3996 34.2383 73.9078 35.2765 73.7985 36.515L67.351 35.149C67.6059 32.8177 68.7534 30.7596 70.7933 28.9746C72.8332 27.1897 75.5288 26.2972 78.8801 26.2972C82.8871 26.2972 85.8377 27.2626 87.7319 29.1932C89.6261 31.0874 90.5732 33.528 90.5732 36.515V49.738C90.5732 51.3408 90.6825 52.7615 90.901 54H84.2349C84.0528 53.1986 83.9617 52.124 83.9617 50.7762C82.2496 53.4354 79.6087 54.765 76.0388 54.765C73.2704 54.765 71.0301 53.9636 69.318 52.3608C67.6424 50.758 66.8046 48.8638 66.8046 46.6782ZM77.5687 49.3556C79.2808 49.3556 80.6833 48.882 81.7761 47.9349C82.9053 46.9514 83.4699 45.3486 83.4699 43.1265V41.9244L77.4048 42.8533C75.1828 43.1812 74.0717 44.3104 74.0717 46.241C74.0717 47.1153 74.3814 47.862 75.0006 48.4813C75.6199 49.0641 76.4759 49.3556 77.5687 49.3556ZM101.887 54H94.62V14.4402H101.887V54ZM111.689 37.4986H123.71C123.637 36.005 123.091 34.7483 122.071 33.7284C121.087 32.7084 119.63 32.1984 117.7 32.1984C115.951 32.1984 114.531 32.7448 113.438 33.8376C112.345 34.9305 111.762 36.1508 111.689 37.4986ZM124.42 44.4925L130.486 46.2957C129.757 48.7727 128.318 50.8126 126.169 52.4154C124.056 54.0182 121.415 54.8196 118.246 54.8196C114.385 54.8196 111.106 53.5264 108.411 50.9401C105.715 48.3174 104.367 44.8204 104.367 40.4491C104.367 36.2965 105.679 32.9088 108.301 30.286C110.924 27.6268 114.021 26.2972 117.59 26.2972C121.743 26.2972 124.985 27.5358 127.316 30.0128C129.684 32.4898 130.868 35.8958 130.868 40.2306C130.868 40.522 130.85 40.8498 130.813 41.2141C130.813 41.5784 130.813 41.8698 130.813 42.0884L130.759 42.4708H111.525C111.598 44.2193 112.29 45.6764 113.602 46.8421C114.913 48.0078 116.479 48.5906 118.301 48.5906C121.397 48.5906 123.437 47.2246 124.42 44.4925ZM140.58 54H133.312V27.1169H140.58V54ZM132.438 18.3197C132.438 17.0812 132.875 16.0248 133.749 15.1506C134.624 14.2399 135.68 13.7846 136.919 13.7846C138.157 13.7846 139.214 14.2217 140.088 15.0959C140.962 15.9702 141.399 17.0448 141.399 18.3197C141.399 19.5218 140.962 20.56 140.088 21.4342C139.214 22.3085 138.157 22.7456 136.919 22.7456C135.68 22.7456 134.624 22.3085 133.749 21.4342C132.875 20.56 132.438 19.5218 132.438 18.3197ZM170.708 14.4402V49.137C170.708 50.9219 170.781 52.5429 170.926 54H163.987C163.805 53.0893 163.714 52.0512 163.714 50.8855C163.095 52.0147 162.111 52.9254 160.763 53.6175C159.452 54.3096 157.922 54.6557 156.173 54.6557C152.349 54.6557 149.198 53.3261 146.721 50.6669C144.28 47.9713 143.06 44.5836 143.06 40.5038C143.06 36.5332 144.262 33.2002 146.666 30.5046C149.107 27.809 152.203 26.4612 155.955 26.4612C159.816 26.4612 162.348 27.5722 163.55 29.7942V14.4402H170.708ZM150.382 40.5038C150.382 42.8715 151.001 44.7475 152.239 46.1318C153.478 47.4796 155.081 48.1535 157.048 48.1535C158.978 48.1535 160.563 47.4613 161.801 46.0771C163.04 44.6929 163.659 42.8169 163.659 40.4491C163.659 38.1178 163.04 36.2965 161.801 34.9851C160.563 33.6373 158.978 32.9634 157.048 32.9634C155.117 32.9634 153.514 33.6373 152.239 34.9851C151.001 36.3329 150.382 38.1725 150.382 40.5038ZM182.526 46.1864C183.873 47.5342 185.494 48.2081 187.389 48.2081C189.283 48.2081 190.886 47.5342 192.197 46.1864C193.545 44.8386 194.219 42.9626 194.219 40.5584C194.219 38.1542 193.545 36.2783 192.197 34.9305C190.886 33.5827 189.283 32.9088 187.389 32.9088C185.494 32.9088 183.873 33.5827 182.526 34.9305C181.214 36.2783 180.558 38.1542 180.558 40.5584C180.558 42.9626 181.214 44.8386 182.526 46.1864ZM177.28 30.3406C179.976 27.645 183.345 26.2972 187.389 26.2972C191.432 26.2972 194.783 27.645 197.442 30.3406C200.138 33.0362 201.486 36.4422 201.486 40.5584C201.486 44.6747 200.138 48.0806 197.442 50.7762C194.783 53.4718 191.432 54.8196 187.389 54.8196C183.345 54.8196 179.976 53.4718 177.28 50.7762C174.621 48.0806 173.291 44.6747 173.291 40.5584C173.291 36.4422 174.621 33.0362 177.28 30.3406Z" fill="white"/>
+                    <path d="M223.396 33.3459H212.632V54H205.31V33.3459H200.829V27.1169H205.31V24.057C205.31 21.0335 206.184 18.6111 207.933 16.7898C209.717 14.9684 212.103 14.0578 215.09 14.0578C216.693 14.0578 217.895 14.2399 218.697 14.6042V20.7239C218.077 20.5418 217.312 20.4507 216.402 20.4507C215.418 20.4507 214.544 20.7421 213.779 21.325C213.014 21.8714 212.632 22.8185 212.632 24.1663V27.1169H230.608V54H223.396V33.3459ZM223.833 21.4342C222.959 20.56 222.522 19.5036 222.522 18.2651C222.522 17.0266 222.959 15.9702 223.833 15.0959C224.707 14.1853 225.764 13.7299 227.002 13.7299C228.241 13.7299 229.297 14.1853 230.171 15.0959C231.045 15.9702 231.483 17.0266 231.483 18.2651C231.483 19.5036 231.045 20.56 230.171 21.4342C229.297 22.2721 228.241 22.691 227.002 22.691C225.764 22.691 224.707 22.2721 223.833 21.4342ZM242.403 38.5367V54H235.136V27.1169H242.184V30.4499C242.949 29.1386 244.042 28.1368 245.463 27.4447C246.884 26.7526 248.377 26.4065 249.943 26.4065C253.113 26.4065 255.517 27.4083 257.156 29.4118C258.832 31.3788 259.669 33.9287 259.669 37.0614V54H252.402V38.3182C252.402 36.7154 251.983 35.4222 251.146 34.4387C250.344 33.4552 249.106 32.9634 247.43 32.9634C245.9 32.9634 244.68 33.4916 243.769 34.548C242.858 35.6044 242.403 36.9339 242.403 38.5367Z" fill="#28B2B6"/>
+                </svg>
+            </div>
+        </header>
+
+        <main class="p-10 flex-grow text-gray-800 space-y-16">
+            
+            <section class="text-center">
+                 <h1 class="text-3xl font-bold brand-text-dark-blue tracking-tight">Empowering Lenders with AI-Driven Intelligence</h1>
+                 <p class="mt-4 max-w-3xl mx-auto text-lg text-gray-600">Kaleidofin offers a suite of advanced AI-powered solutions designed to help financial institutions optimize their lending lifecycle, from customer acquisition to collections.</p>
+                
+                 <div class="mt-10 p-6 bg-brand-light-teal-bg rounded-xl">
+                    <h2 class="text-2xl font-bold brand-text-dark-blue">Tailored Benefits for Every Lender</h2>
+                    <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-6 text-center">
+                        <div class="p-4"><div class="flex justify-center items-center h-16 w-16 rounded-full bg-white mx-auto shadow-md"><svg class="w-8 h-8 brand-text-dark-blue" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.36 48.36 0 0012 9.75c-2.551 0-5.056.2-7.5.582V21M3 21h18M12 6.75h.008v.008H12V6.75z" /></svg></div><h3 class="mt-4 text-lg font-semibold brand-text-dark-blue">Banks</h3></div>
+                        <div class="p-4"><div class="flex justify-center items-center h-16 w-16 rounded-full bg-white mx-auto shadow-md"><svg class="w-8 h-8 brand-text-dark-blue" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M9 21v-3.375c0-.621.504-1.125 1.125-1.125h3.75c.621 0 1.125.504 1.125 1.125V21" /></svg></div><h3 class="mt-4 text-lg font-semibold brand-text-dark-blue">Fintech Lenders</h3></div>
+                        <div class="p-4"><div class="flex justify-center items-center h-16 w-16 rounded-full bg-white mx-auto shadow-md"><svg class="w-8 h-8 brand-text-dark-blue" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 21v-7.5a.75.75 0 01.75-.75h3a.75.75 0 01.75.75V21m-4.5 0H2.25v-7.5a.75.75 0 01.75-.75h7.5a.75.75 0 01.75.75v7.5m0-7.5h.008v.008H12v-.008z" /></svg></div><h3 class="mt-4 text-lg font-semibold brand-text-dark-blue">NBFCs & MFIs</h3></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="p-8 rounded-xl border border-gray-200 shadow-sm">
+                <div class="product-logo">
+                    <svg width="164" height="30" viewBox="0 0 164 30" fill="none" xmlns="http://www.w3.org/2000/svg" class="h-8 w-auto"><path d="M0.10498 8.45524L17.0684 0V6.76419L0.10498 15.2194V8.45524Z" fill="#0F547E"/><path d="M0.10498 15.3885L17.0684 23.8437V17.0795L0.10498 8.62427V15.3885Z" fill="#28B2B6"/><path d="M38.8973 7.7921L32.7479 14.3622L39.0221 23.408H33.9341L29.8762 17.441L28.1593 19.2819V23.408H24.0078V0.428467H28.1593V13.6005L33.4659 7.7921H38.8973Z" fill="#0F547E"/><path d="M43.7228 23.4081H39.5712V7.79212H43.7228V23.4081ZM39.0718 2.682C39.0718 1.96258 39.3215 1.34894 39.8209 0.841103C40.3203 0.312106 40.9239 0.0476074 41.6314 0.0476074C42.3389 0.0476074 42.9424 0.301527 43.4418 0.809364C43.9412 1.3172 44.191 1.94142 44.191 2.682C44.191 3.38028 43.9412 3.98334 43.4418 4.49118C42.9424 4.99902 42.3389 5.25293 41.6314 5.25293C40.9239 5.25293 40.3203 4.99902 39.8209 4.49118C39.3215 3.98334 39.0718 3.38028 39.0718 2.682Z" fill="#0F547E"/><path d="M63.6016 21.7378C62.0603 23.2502 60.1787 24.0064 57.9568 24.0064C55.7349 24.0064 53.8533 23.2502 52.312 21.7378C50.7707 20.2054 50 18.3348 50 16.1258C50 13.9169 50.7707 12.0562 52.312 10.5437C53.8533 9.01139 55.7349 8.24522 57.9568 8.24522C60.1787 8.24522 62.0603 9.01139 63.6016 10.5437C65.1429 12.0562 65.9136 13.9169 65.9136 16.1258C65.9136 18.3348 65.1429 20.2054 63.6016 21.7378ZM55.4947 18.6631C56.1553 19.3198 56.976 19.6482 57.9568 19.6482C58.9376 19.6482 59.7583 19.3198 60.4189 18.6631C61.0795 18.0064 61.4097 17.1606 61.4097 16.1258C61.4097 15.091 61.0795 14.2452 60.4189 13.5885C59.7583 12.9318 58.9376 12.6034 57.9568 12.6034C56.976 12.6034 56.1553 12.9318 55.4947 13.5885C54.8341 14.2452 54.5038 15.091 54.5038 16.1258C54.5038 17.1606 54.8341 18.0064 55.4947 18.6631Z" fill="#28B2B6"/><path d="M71.4636 11.3198C71.7439 10.3646 72.3043 9.63825 73.1451 9.14074C74.0058 8.62333 74.9466 8.36462 75.9675 8.36462V13.4392C74.8665 13.2601 73.8356 13.4492 72.8748 14.0064C71.934 14.5437 71.4636 15.489 71.4636 16.8422V23.5885H66.9598V8.66313H71.4636V11.3198Z" fill="#28B2B6"/><path d="M80.715 6.57358C80.1946 7.09099 79.5641 7.3497 78.8234 7.3497C78.0828 7.3497 77.4422 7.09099 76.9018 6.57358C76.3813 6.03626 76.1211 5.39945 76.1211 4.66313C76.1211 3.92681 76.3813 3.29995 76.9018 2.78253C77.4422 2.24522 78.0828 1.97656 78.8234 1.97656C79.5641 1.97656 80.1946 2.24522 80.715 2.78253C81.2555 3.29995 81.5257 3.92681 81.5257 4.66313C81.5257 5.39945 81.2555 6.03626 80.715 6.57358ZM76.5715 23.5885V8.66313H81.0753V23.5885H76.5715Z" fill="#28B2B6"/><path d="M93.8892 8.66313H98.273V22.8422C98.273 25.1905 97.5023 26.9616 95.961 28.1557C94.4197 29.3696 92.5481 29.9766 90.3462 29.9766C86.9633 29.9766 84.5913 28.7726 83.2301 26.3646L87.0734 24.1557C87.754 25.4094 88.895 26.0363 90.4963 26.0363C91.5573 26.0363 92.388 25.7577 92.9885 25.2004C93.589 24.6631 93.8892 23.8771 93.8892 22.8422V21.4691C92.8484 22.7626 91.3871 23.4094 89.5055 23.4094C87.4037 23.4094 85.6422 22.6731 84.221 21.2004C82.8198 19.7079 82.1192 17.9169 82.1192 15.8273C82.1192 13.7378 82.8198 11.9567 84.221 10.484C85.6422 8.99149 87.4037 8.24522 89.5055 8.24522C91.3871 8.24522 92.8484 8.89199 93.8892 10.1855V8.66313ZM87.6439 18.3348C88.3245 18.9716 89.1952 19.29 90.2561 19.29C91.317 19.29 92.1878 18.9716 92.8684 18.3348C93.549 17.698 93.8892 16.8621 93.8892 15.8273C93.8892 14.7925 93.549 13.9567 92.8684 13.3198C92.1878 12.683 91.317 12.3646 90.2561 12.3646C89.1952 12.3646 88.3245 12.683 87.6439 13.3198C86.9633 13.9567 86.623 14.7925 86.623 15.8273C86.623 16.8621 86.9633 17.698 87.6439 18.3348Z" fill="#28B2B6"/><path d="M104.219 6.57358C103.699 7.09099 103.068 7.3497 102.328 7.3497C101.587 7.3497 100.947 7.09099 100.406 6.57358C99.8858 6.03626 99.6255 5.39945 99.6255 4.66313C99.6255 3.92681 99.8858 3.29995 100.406 2.78253C100.947 2.24522 101.587 1.97656 102.328 1.97656C103.068 1.97656 103.699 2.24522 104.219 2.78253C104.76 3.29995 105.03 3.92681 105.03 4.66313C105.03 5.39945 104.76 6.03626 104.219 6.57358ZM100.076 23.5885V8.66313H104.58V23.5885H100.076Z" fill="#28B2B6"/><path d="M115.172 8.24522C116.773 8.24522 118.104 8.79248 119.165 9.88701C120.246 10.9815 120.787 12.494 120.787 14.4243V23.5885H116.283V15.081C116.283 14.2054 116.033 13.5388 115.532 13.081C115.052 12.6034 114.431 12.3646 113.67 12.3646C112.81 12.3646 112.129 12.6233 111.629 13.1407C111.128 13.6582 110.878 14.4243 110.878 15.4393V23.5885H106.374V8.66313H110.878V10.0661C111.779 8.85219 113.21 8.24522 115.172 8.24522Z" fill="#28B2B6"/><path d="M133.277 8.66313H137.781V23.5885H133.277V22.1855C132.217 23.3995 130.725 24.0064 128.804 24.0064C126.822 24.0064 125.131 23.2502 123.729 21.7378C122.328 20.2054 121.628 18.3348 121.628 16.1258C121.628 13.9169 122.328 12.0562 123.729 10.5437C125.131 9.01139 126.822 8.24522 128.804 8.24522C130.725 8.24522 132.217 8.85219 133.277 10.0661V8.66313ZM127.122 18.7825C127.783 19.4393 128.644 19.7676 129.704 19.7676C130.765 19.7676 131.626 19.4393 132.287 18.7825C132.947 18.1258 133.277 17.2402 133.277 16.1258C133.277 15.0114 132.947 14.1258 132.287 13.4691C131.626 12.8124 130.765 12.484 129.704 12.484C128.644 12.484 127.783 12.8124 127.122 13.4691C126.462 14.1258 126.131 15.0114 126.131 16.1258C126.131 17.2402 126.462 18.1258 127.122 18.7825Z" fill="#28B2B6"/><path d="M148.382 12.9616H145.289V18.2452C145.289 18.8422 145.529 19.2203 146.01 19.3795C146.49 19.5388 147.281 19.5885 148.382 19.5288V23.5885C145.519 23.887 143.538 23.6184 142.437 22.7825C141.336 21.9268 140.785 20.4144 140.785 18.2452V12.9616H138.383V8.66313H140.785V5.82731L145.289 4.48403V8.66313H148.382V12.9616Z" fill="#28B2B6"/><path d="M153.161 17.9169C153.681 19.3099 154.882 20.0064 156.764 20.0064C157.985 20.0064 158.946 19.6283 159.646 18.8721L163.249 20.9318C161.768 22.9815 159.586 24.0064 156.704 24.0064C154.182 24.0064 152.16 23.2601 150.639 21.7676C149.137 20.2751 148.387 18.3945 148.387 16.1258C148.387 13.8771 149.127 12.0064 150.609 10.5139C152.11 9.00144 154.032 8.24522 156.373 8.24522C158.555 8.24522 160.367 9.00144 161.808 10.5139C163.269 12.0064 164 13.8771 164 16.1258C164 16.7626 163.94 17.3596 163.82 17.9169H153.161ZM153.071 14.5736H159.526C159.086 13.0014 158.025 12.2154 156.343 12.2154C154.602 12.2154 153.511 13.0014 153.071 14.5736Z" fill="#28B2B6"/></svg>
+                </div>
+                <h2 class="mt-2 text-2xl font-semibold brand-text-dark-blue">Automated Credit Decisioning Engine</h2>
+                <p class="mt-2 text-gray-600">Our automated credit decisioning engine is tailored to your specific risk appetite, powered by proprietary, context-adaptive ki score models. This ensures an increase in your approval rates without a corresponding increase in loss rates.</p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+                    <div class="flex items-start space-x-3"><div class="icon-lg bg-brand-light-teal-bg"><svg class="w-6 h-6 brand-text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4"></path></svg></div><div><h3 class="font-semibold">LOS Integration</h3><p class="text-sm text-gray-600">Seamlessly integrates with your LOS.</p></div></div>
+                    <div class="flex items-start space-x-3"><div class="icon-lg bg-brand-light-teal-bg"><svg class="w-6 h-6 brand-text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg></div><div><h3 class="font-semibold">Accurate AI/ML Engine</h3><p class="text-sm text-gray-600">Leverage the latest AI for highly accurate risk assessment.</p></div></div>
+                    <div class="flex items-start space-x-3"><div class="icon-lg bg-brand-light-teal-bg"><svg class="w-6 h-6 brand-text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg></div><div><h3 class="font-semibold">Configurable Rule Engine</h3><p class="text-sm text-gray-600">Easily configure a rule engine on top of our models.</p></div></div>
+                    <div class="flex items-start space-x-3"><div class="icon-lg bg-brand-light-teal-bg"><svg class="w-6 h-6 brand-text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg></div><div><h3 class="font-semibold">Backtesting Simulation</h3><p class="text-sm text-gray-600">Build confidence with backtesting before going live.</p></div></div>
+                    <div class="flex items-start space-x-3"><div class="icon-lg bg-brand-light-teal-bg"><svg class="w-6 h-6 brand-text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg></div><div><h3 class="font-semibold">Proven Track Record</h3><p class="text-sm text-gray-600">Models built on extensive data with proven accuracy.</p></div></div>
+                    <div class="flex items-start space-x-3"><div class="icon-lg bg-brand-light-teal-bg"><svg class="w-6 h-6 brand-text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 10h.01M15 10h.01M10 14h4"></path><path d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.536L15.232 5.232z"></path></svg></div><div><h3 class="font-semibold">Continuous Model Monitoring</h3><p class="text-sm text-gray-600">We continuously monitor and retrain models for peak performance.</p></div></div>
+                </div>
+
+                <div class="mt-10">
+                    <h3 class="text-xl font-semibold brand-text-dark-blue">Deal Smart Add-On Module</h3>
+                    <div class="mt-4 grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="p-4 bg-gray-50 rounded-lg border border-gray-200"><h4 class="font-semibold brand-text-dark-blue">Loan Amount Recommendation</h4><p class="text-sm text-gray-600 mt-1">Upsell and provide counters on existing loans to maximize opportunities.</p></div>
+                        <div class="p-4 bg-gray-50 rounded-lg border border-gray-200"><h4 class="font-semibold brand-text-dark-blue">Risk-Based Pricing</h4><p class="text-sm text-gray-600 mt-1">Implement dynamic pricing for better conversions and improved margins.</p></div>
+                        <div class="p-4 bg-gray-50 rounded-lg border border-gray-200"><h4 class="font-semibold brand-text-dark-blue">Loan Tenure Optimization</h4><p class="text-sm text-gray-600 mt-1">Optimize tenures based on borrower's cashflow and risk profile.</p></div>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="p-8 rounded-xl border border-gray-200 shadow-sm">
+                 <div class="product-logo">
+                     <svg width="281" height="46" viewBox="0 0 281 46" fill="none" xmlns="http://www.w3.org/2000/svg" class="h-8 w-auto"><path d="M-3.8147e-06 16.0267L32.6945 0V12.8214L-3.8147e-06 28.8481V16.0267Z" fill="#0F547E"/><path d="M-3.8147e-06 29.1686L32.6945 45.1953V32.3739L-3.8147e-06 16.3472V29.1686Z" fill="#28B2B6"/><path d="M74.7661 14.7699L62.9142 27.2234L75.0068 44.3695H65.2004L57.3794 33.0591L54.0703 36.5485V44.3695H46.0689V0.812267H54.0703V25.7795L64.298 14.7699H74.7661Z" fill="#0F547E"/><path d="M84.0669 44.3695H76.0652V14.7699H84.0669V44.3695ZM75.1027 5.08377C75.1027 3.72009 75.5841 2.55698 76.5466 1.59438C77.5091 0.591676 78.6724 0.0903244 80.036 0.0903244C81.3996 0.0903244 82.5629 0.571622 83.5254 1.53422C84.4879 2.49682 84.9693 3.67999 84.9693 5.08377C84.9693 6.40734 84.4879 7.55043 83.5254 8.51301C82.5629 9.4756 81.3996 9.9569 80.036 9.9569C78.6724 9.9569 77.5091 9.4756 76.5466 8.51301C75.5841 7.55043 75.1027 6.40734 75.1027 5.08377Z" fill="#0F547E"/><path d="M125.977 14.0248C129.394 14.0248 132.116 15.1373 134.143 17.3625C136.209 19.5877 137.242 22.5678 137.242 26.303V44.6607H129.553V26.8394C129.553 25.0513 129.116 23.6606 128.242 22.6672C127.368 21.6738 126.136 21.1771 124.547 21.1771C122.798 21.1771 121.427 21.7533 120.434 22.9056C119.48 24.0579 119.004 25.7268 119.004 27.9122V44.6607H111.315V26.8394C111.315 25.0513 110.878 23.6606 110.004 22.6672C109.129 21.6738 107.898 21.1771 106.308 21.1771C104.6 21.1771 103.229 21.7533 102.196 22.9056C101.202 24.0579 100.705 25.7268 100.705 27.9122V44.6607H93.0167V14.8592H100.705V18.0181C102.494 15.3559 105.255 14.0248 108.99 14.0248C112.646 14.0248 115.348 15.4552 117.096 18.3162C119.083 15.4552 122.043 14.0248 125.977 14.0248Z" fill="#28B2B6"/><path d="M165.28 40.9653C162.22 43.9852 158.485 45.4951 154.075 45.4951C149.664 45.4951 145.929 43.9852 142.869 40.9653C139.849 37.9057 138.339 34.1705 138.339 29.7599C138.339 25.3493 139.849 21.6341 142.869 18.6142C145.929 15.5546 149.664 14.0248 154.075 14.0248C158.485 14.0248 162.22 15.5546 165.28 18.6142C168.34 21.6341 169.869 25.3493 169.869 29.7599C169.869 34.1705 168.34 37.9057 165.28 40.9653ZM148.293 35.6606C149.843 37.2103 151.77 37.9851 154.075 37.9851C156.379 37.9851 158.306 37.2103 159.856 35.6606C161.406 34.1109 162.181 32.144 162.181 29.7599C162.181 27.3758 161.406 25.4089 159.856 23.8592C158.306 22.3096 156.379 21.5347 154.075 21.5347C151.77 21.5347 149.843 22.3096 148.293 23.8592C146.783 25.4089 146.028 27.3758 146.028 29.7599C146.028 32.144 146.783 34.1109 148.293 35.6606Z" fill="#28B2B6"/><path d="M187.965 14.0248C191.223 14.0248 193.905 15.1175 196.011 17.3029C198.157 19.4884 199.23 22.5082 199.23 26.3626V44.6607H191.541V27.3162C191.541 25.3294 191.004 23.8195 189.932 22.7864C188.859 21.7135 187.428 21.1771 185.64 21.1771C183.653 21.1771 182.064 21.793 180.872 23.0248C179.68 24.2566 179.084 26.1043 179.084 28.5679V44.6607H171.395V14.8592H179.084V18.197C180.951 15.4155 183.912 14.0248 187.965 14.0248Z" fill="#28B2B6"/><path d="M205.726 11.283C204.455 11.283 203.342 10.8261 202.388 9.91215C201.475 8.9585 201.018 7.84591 201.018 6.57438C201.018 5.30285 201.475 4.19027 202.388 3.23662C203.342 2.28297 204.455 1.80615 205.726 1.80615C207.037 1.80615 208.15 2.28297 209.064 3.23662C210.018 4.19027 210.494 5.30285 210.494 6.57438C210.494 7.84591 210.018 8.9585 209.064 9.91215C208.15 10.8261 207.037 11.283 205.726 11.283ZM201.912 44.6607V14.8592H209.6V44.6607H201.912Z" fill="#28B2B6"/><path d="M230.704 22.25H223.969V34.6474C223.969 35.6805 224.227 36.4354 224.744 36.9123C225.26 37.3891 226.015 37.6672 227.009 37.7467C228.002 37.7865 229.234 37.7666 230.704 37.6871V44.6607C225.419 45.2567 221.684 44.76 219.499 43.1706C217.353 41.5812 216.28 38.7401 216.28 34.6474V22.25H211.095V14.8592H216.28V8.8393L223.969 6.51478V14.8592H230.704V22.25Z" fill="#28B2B6"/><path d="M257.604 40.9653C254.545 43.9852 250.81 45.4951 246.399 45.4951C241.989 45.4951 238.253 43.9852 235.194 40.9653C232.174 37.9057 230.664 34.1705 230.664 29.7599C230.664 25.3493 232.174 21.6341 235.194 18.6142C238.253 15.5546 241.989 14.0248 246.399 14.0248C250.81 14.0248 254.545 15.5546 257.604 18.6142C260.664 21.6341 262.194 25.3493 262.194 29.7599C262.194 34.1705 260.664 37.9057 257.604 40.9653ZM240.618 35.6606C242.167 37.2103 244.094 37.9851 246.399 37.9851C248.704 37.9851 250.631 37.2103 252.181 35.6606C253.73 34.1109 254.505 32.144 254.505 29.7599C254.505 27.3758 253.73 25.4089 252.181 23.8592C250.631 22.3096 248.704 21.5347 246.399 21.5347C244.094 21.5347 242.167 22.3096 240.618 23.8592C239.108 25.4089 238.353 27.3758 238.353 29.7599C238.353 32.144 239.108 34.1109 240.618 35.6606Z" fill="#28B2B6"/><path d="M271.408 19.985C272.124 18.0777 273.296 16.6473 274.925 15.6936C276.594 14.74 278.442 14.2632 280.468 14.2632V22.846C278.124 22.5678 276.018 23.0447 274.15 24.2765C272.322 25.5082 271.408 27.5546 271.408 30.4156V44.6607H263.72V14.8592H271.408V19.985Z" fill="#28B2B6"/></svg>
+                </div>
+                <h2 class="mt-2 text-2xl font-semibold brand-text-dark-blue">From Reactive Guesswork to Predictive Growth</h2>
+                <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="p-4 bg-white rounded-lg"><h3 class="font-semibold brand-text-dark-blue">Early Warning Signals</h3><p class="text-sm text-gray-600 mt-1">Flag delinquent customers with a high probability of default for proactive intervention.</p></div>
+                    <div class="p-4 bg-white rounded-lg"><h3 class="font-semibold brand-text-dark-blue">Optimize Recovery</h3><p class="text-sm text-gray-600 mt-1">Focus recovery efforts based on calculated "willingness" and "ability to pay".</p></div>
+                    <div class="p-4 bg-white rounded-lg"><h3 class="font-semibold brand-text-dark-blue">Accelerate Growth</h3><p class="text-sm text-gray-600 mt-1">Confidently grow your loan book by identifying low-risk customers.</p></div>
+                </div>
+                
+                <div class="mt-8">
+                     <h2 class="text-2xl font-bold brand-text-dark-blue">The Intelligence Engine</h2>
+                    <div class="mt-4 grid grid-cols-2 gap-4">
+                        <div class="p-4 bg-brand-light-teal-bg rounded-lg"><h4 class="font-semibold brand-text-dark-blue">Customer Risk Analysis</h4><p class="text-sm text-gray-700">Classify and manage individual borrowers by risk category, enabling precise, targeted intervention.</p></div>
+                        <div class="p-4 bg-brand-light-teal-bg rounded-lg"><h4 class="font-semibold brand-text-dark-blue">Cohort Analysis</h4><p class="text-sm text-gray-700">Identify which segments, branches, or loan officers present hidden risks or untapped opportunities.</p></div>
+                    </div>
+                </div>
+
+                <h2 class="text-2xl font-bold brand-text-dark-blue mt-12">Unified Insights, Tailored for Your Team</h2>
+                 <div class="mt-4 space-y-3">
+                     <div class="flex items-start space-x-3"><div class="icon-lg bg-brand-light-teal-bg"><svg class="w-6 h-6 brand-text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 8v8m-4-5v5m-4-2v2m-2 4h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg></div><div><h4 class="font-semibold">For the CXO: Strategic Oversight</h4><p class="text-sm text-gray-600">Access a high-level portfolio view to identify the greatest opportunities and risks.</p></div></div>
+                     <div class="flex items-start space-x-3"><div class="icon-lg bg-brand-light-teal-bg"><svg class="w-6 h-6 brand-text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg></div><div><h4 class="font-semibold">For Managers: Tactical Control</h4><p class="text-sm text-gray-600">Monitor branch, originator, and cohort performance to identify and act on underperformance.</p></div></div>
+                     <div class="flex items-start space-x-3"><div class="icon-lg bg-brand-light-teal-bg"><svg class="w-6 h-6 brand-text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 5l7 7-7 7M5 5l7 7-7 7"></path></svg></div><div><h4 class="font-semibold">For Field Agents: Focused Action</h4><p class="text-sm text-gray-600">Equip field agents with prioritized action lists for focused and effective follow-up.</p></div></div>
+                 </div>
+            </section>
+            
+            <section class="p-8 rounded-xl border border-gray-200 shadow-sm">
+                <h1 class="text-3xl font-bold brand-text-dark-blue tracking-tight">Wholesale Lending Suite</h1>
+                <p class="mt-2 text-gray-600">Transform your wholesale lending operations with a comprehensive, AI-powered platform designed for precision, transparency, and growth.</p>
+                
+                <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="space-y-4">
+                        <h3 class="text-xl font-semibold brand-text-dark-blue border-b-2 border-brand-teal pb-2">Seamless Onboarding & Structuring</h3>
+                        <div class="flex items-start space-x-3"><div class="icon-md bg-brand-light-teal-bg mt-1 flex-shrink-0"><svg class="w-5 h-5 brand-text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"></path></svg></div><div><h4 class="font-semibold">Streamlined Data Ingestion</h4><p class="text-sm text-gray-600">Securely upload files via our UI or automate intake through SFTP, with an intelligent validation layer to ensure data integrity.</p></div></div>
+                        <div class="flex items-start space-x-3"><div class="icon-md bg-brand-light-teal-bg mt-1 flex-shrink-0"><svg class="w-5 h-5 brand-text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg></div><div><h4 class="font-semibold">Effortless Originator Onboarding</h4><p class="text-sm text-gray-600">Automate due diligence with our proprietary ki score grade for a clear, immediate risk assessment of new partners.</p></div></div>
+                        <div class="flex items-start space-x-3"><div class="icon-md bg-brand-light-teal-bg mt-1 flex-shrink-0"><svg class="w-5 h-5 brand-text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z"></path></svg></div><div><h4 class="font-semibold">Intelligent Transaction Structuring</h4><p class="text-sm text-gray-600">Model cashflow waterfalls with advanced simulations and utilize granular, loan-level scoring for every asset in a transaction.</p></div></div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <h3 class="text-xl font-semibold brand-text-dark-blue border-b-2 border-brand-teal pb-2">Proactive Monitoring & Oversight</h3>
+                        <div class="flex items-start space-x-3"><div class="icon-md bg-brand-light-teal-bg mt-1 flex-shrink-0"><svg class="w-5 h-5 brand-text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg></div><div><h4 class="font-semibold">Robust Covenant Monitoring</h4><p class="text-sm text-gray-600">Define and track financial and document-based covenants with automated tracking and an early warning system for potential breaches.</p></div></div>
+                        <div class="flex items-start space-x-3"><div class="icon-md bg-brand-light-teal-bg mt-1 flex-shrink-0"><svg class="w-5 h-5 brand-text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg></div><div><h4 class="font-semibold">Multi-Level Portfolio View</h4><p class="text-sm text-gray-600">Gain a 360-degree view of your entire operation, with powerful drill-down capabilities from overall portfolio to originator and transaction levels.</p></div></div>
+                        <div class="flex items-start space-x-3"><div class="icon-md bg-brand-light-teal-bg mt-1 flex-shrink-0"><svg class="w-5 h-5 brand-text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg></div><div><h4 class="font-semibold">Actionable Insights</h4><p class="text-sm text-gray-600">Analyze risk concentration, delinquency trends, collection efficiency, and portfolio yield across all originators and transactions.</p></div></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="bg-brand-dark-teal-bg text-white mt-auto p-10 text-center">
+            <h3 class="text-2xl font-bold">Ready to transform your lending operations?</h3>
+            <p class="mt-2 text-teal-200 max-w-lg mx-auto">Get in touch with us today to learn how our AI-powered solutions can help you achieve your business goals.</p>
+            <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-6">
+                 <a href="https://www.kaleidofin.com/request-a-demo" target="_blank" class="bg-brand-teal text-white font-semibold py-3 px-8 rounded-lg shadow-md hover:bg-opacity-90 transition w-full sm:w-auto">Request a Demo</a>
+                 <div class="flex flex-col items-center sm:items-start text-sm space-y-2">
+                    <a href="mailto:info@kaleidofin.com" class="hover:text-brand-teal flex items-center gap-2 transition">
+                        <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        <span>info@kaleidofin.com</span>
+                    </a>
+                    <div class="flex items-center gap-2">
+                        <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                        <span>1800 419 7536</span>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
+
